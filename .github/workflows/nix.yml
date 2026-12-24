@@ -19,6 +19,7 @@ jobs:
   nix-build:
     needs: nix-check
     strategy:
+      fail-fast: false
       matrix:
         os: [ubuntu-latest, macos-latest]
     runs-on: ${{ matrix.os }}
